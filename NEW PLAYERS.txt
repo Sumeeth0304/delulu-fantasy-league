@@ -1,0 +1,110 @@
+NEW PLAYERS:
+
+Player name:	Team	Country	Role	Base price	Final price	Cap/uncap
+Finn Allen	KKR	Newzealand	Batter/wk	2crs	2crs	Cap
+Tejasvi Singh	KKR	India	Allrounder	30 lakhs	3crs	Uncap
+Daksh Kamra	KKR	India	Bowler	30 lakhs	30 lakhs	Uncap
+Sarthank Ranjan	KKR	India	Batter	30 lakhs	30 lakhs	Uncap
+Kartik Sharma	CSK	India	Batter/wk	30 lakhs	14.2crs	Uncap
+Prashant Veer	CSK	India	Allrounder	30 lakhs	14.2crs	Uncap
+Zak Foulkes	CSK	Newzealand	Bowler	75 lakhs 	75 lakhs	Cap
+Auqib Nabi	DC	India	Allrounder	30 lakhs	8.4crs	Uncap
+Pathun Nissanka	DC	Sri Lanka	Batter/wk	75 lakhs 	4crs	Cap
+Sahil Parakh	DC	India	Batter	30 lakhs	30 lakhs	Uncap
+Mangesh Yadav	RCB	India	Bowler	30 lakhs	5.2crs	Uncqp
+Jacob Duffy	RCB	Newzealand	Bowler	2crs	2crs	Cap
+Satwik Deswal	RCB	India	Allrounder	30 lakhs	30 lakhs	Uncap
+Vihaan Malhotra	Rcb	India	Allrounder	30 lakhs	30 lakhs	Uncap
+Mukul Choudhary	LSG	India	Batter/wk	30 lakhs	2.6crs	Uncap
+Akshat Raghuwanshi	LSG	India	Batter	30 lakhs	2.2crs	Uncap
+Naman Tiwari	LSG	India	Bowler	30 lakhs	1cr	Uncap
+Jack Edwards	SRH	Australia 	Allrounder 	2crs	3crs	Uncap
+Salil Arora	SRH	India	Batter/wk	30 lakhs	1.5crs	Uncap
+Shivang Kumar	SRH	India	Allrounder	30 lakhs	30 lakhs	Uncap
+Sakib Hussain	SRH	India	Bowler	30 lakhs	30 lakhs	Uncap
+Mayank Rawat	MI	India	Allrounder 	30 lakhs	30 lakhs	Uncqp
+Mohammed Izhar	MI	India	Bowler	30 lakhs	30 lakhs	Uncap
+Danish Malewar	MI	India	Batter	30 lakhs	30lakhs	Uncap
+Ravi Singh	RR	India	Bowler	30 lakhs	95 lakhs	Uncap
+Yash Raj Punja	RR	India	Bowler	30 lakhs	30 lakhs	Uncqp
+Brijesh Sharma	RR	India	Bowler	30 lakhs	30 lakhs	Uncap
+Ashok Sharma	GT	India	Bowler	30 lakhs	90 lakhs	Uncap
+Prithviraj Yarra	GT	India	Bowler	30 lakhs	30 lakhs	Uncap
+Cooper Connolly	PBKS	Australia 	Allrounder	2crs	3crs	Cap
+Vishal Nishad	PBKS	India	Bowler	3 lakhs 	3 lakhs	Uncap
+Bengaluru Team:
+
+
+Player's name	Team	Country	Role	Base price	Cap/uncap
+Rajat Patidar	RCB	India	Batter	2crs	Cap
+Manish Pandey	KKR	India	Batter	1cr	Uncap
+Devdutt Padikkal	RCB	India	Batter	2crs	Cap
+Abhishek Sharma	SRH	India	Batter	2crs	Cap
+Ms Dhoni	CSK	India	Batter/wk	2crs	Uncap(apparently) 
+Prabsimran Singh	PBKS	India	Batter/wk	2crs	Uncap
+Jacob Bethell	RCB	England	Allrounder	1cr	Cap
+Swapnil Singh	RCB	India	Allrounder	30 lakhs	Uncap
+Marcus Stoinis	PBKS	Australia	Allrounder	2crs	Cap
+T Natarajan	DC	India	Bowler	2crs	Cap
+Avesh Khan	DC	India	Bowler	2crs	Cap
+Ravi Bishnoi	RR	India	Bowler	2crs	Cap
+W Hasaranga	Lsg	Sri Lanka	Bowler	2crs	Cap
+Shreyas Gopal	CSK	India	Bowler	30 lakhs	Uncap
+
+
+UNSOLD LAST TEAM:
+
+
+Prithvi Shaw	DC	India	Batter	50 lakhs	Cap
+Vipraj Nigam	DC	India	Allrounder	30 lakhs	Cap
+ Ishant Sharma	GT	India	Bowler	75 lakhs	Uncap
+ Spencer Johnson	CSK	Australia 	Bowler	1cr	Cap
+Jason Holder	GT	West Indies	Allrounder	1cr	Cap
+ Mitchell Marsh	LSG	Australia 	Allrounder	2crs	Cap
+Ashok Sharma	GT	India	Bowler	30 lakhs	Uncap
+Blessing Muzarbani	KKR	Zimbabwe	Bowler	50 lakhs	Cap
+Mukul Choudhary	LSG	India	Batter/wk	30 lakhs	Uncap
+ Josh Inglis	LSG	Australia 	Batter/wk	2crs	Cap
+ Azmatullah Omarzai	PBKS	Afganistan	Allrounder	2crs	Cap
+ Kuldeep Sen	PBKS	India	Bowler	75 lakhs	Uncap
+Mohsin Khan	LSG	India	Bowler	30 lakhs	Uncap
+Allah Ghazanfar	MI	Afganistan	Allrounder	75 lakhs	Cap
+ Kwena Maphaka	RR	South Africa	Bowler	1cr	Cap
+ Nuwan Thushara	RCB	Sri Lanka	Bowler	1cr	Cap
+ Romario Shepherd	RCB	West Indies	Allrounder 	1cr	Cap
+Donovin Ferriera	RR	South Africa	Allrounder 	1cr	Cap
+ Jaydev Unadkat	SRH	India	Bowler	1cr	Uncap
+ Mayank Yadav	LSG	India	Bowler	2crs	Cap
+Sameer Rizvi	DC	India	Batter/wk	30 lakhs	Uncap
+Aman Rao	RR	India	Batter	30 lakhs	Uncap
+ Mohd. Arshad Khan	GT	India	Allrounder	30 lakhs	Uncap
+Dasun Shanaka	RR	Sri Lanka	Allrounder	2crs	Cap
+Vignesh Puthur	RR	India	Bowler	30 lakhs	Uncap
+Adam Milne	RR	England	Bowler	75 lakhs	Cap
+ Vaibhav Arora	KKR	India	Bowler	30 lakhs	Uncap
+ Anukul Roy	KKR	India	Allrounder 	30 lakhs	Uncap
+ M. Siddharth	LSG	India	Allrounder	30 lakhs	Uncap
+ Arshin Kulkarni	LSG	India	Batter	30 lakhs	Uncap
+Nandre Burger	RR	South Africa	Bowler	75 lakhs	Cap
+ Robin Minz	MI	India	Batter/wk	30 lakhs	Uncap
+ Arjun Tendulkar	LSG	India	Allrounder 	30 lakhs	Uncap
+ Raj Angad Bawa	MI	India	Allrounder 	30 lakhs	Uncap
+ Priyansh Arya	PBKS	India	Batter	30 lakhs	Uncap
+Yash Thakur	PBKS	India	Bowler	30 lakhs	Uncap
+Mangesh Yadav	RCB	India	Bowler	30 lakhs	Uncap
+Brydon Carse	SRH	England	Allrounder 	75 lakhs	Cap
+Smaran Ravichandran	SRH	India	Batter	30 lakhs	Uncap
+Krains Fuletra	SRH	India	Bowler	30 lakhs	Uncap
+ Vaibhav Suryavanshi	RR	India	Batter	30 lakhs	Uncap
+ Shubham Dubey	RR	India	Batter	30 lakhs	Uncap
+David Payne	SRH	England	Allrounder	50 lakhs	Uncap
+Sakib Hussain	SRH	India	Bowler	30 lakhs	Uncap
+ Rasikh Dar	RCB	India	Bowler	30 lakhs	Uncap
+Onkar Tarmale	SRH	India	Bowler	30 lakhs	Uncap
+ Eshan Malinga	SRH	Sri Lanka	Bowler	50 lakhs	Cap
+Zeeshan Ansari	SRH	India	Bowler	30 lakhs	Uncap
+Amit Kumar	SRH	India	Bowler	30 lakhs	Uncap
+Praful Hinge	SRH	India	Bowler	30 lakhs	Uncap
+Shivam Mavi	SRH	India	Bowler	30 lakhs	Uncap
+
+
